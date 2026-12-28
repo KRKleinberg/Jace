@@ -30,7 +30,7 @@
 		"typescript-eslint": "^8.75.0"
 	},
 	"dependencies": {
-		"discord.js": "^14.28.1",
+		"discord.js": "^14.29.0",
 		"lavalink-client": "^2.11.2",
 		"mongodb": "^7.10.0",
 		"redis": "^6.4.0",
